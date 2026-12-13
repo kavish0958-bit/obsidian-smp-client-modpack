@@ -1,0 +1,23 @@
+{
+  "game": "Minecraft Java Edition",
+  "minecraft_version": "26.3",
+  "loader": "Fabric",
+  "fabric_loader_version": "0.20.1",
+  "java_major": 25,
+  "mods": [
+    {"name":"Fabric API","version":"0.169.0+26.3","source":"https://modrinth.com/mod/fabric-api/version/nhe4QKNC","kind":"dependency"},
+    {"name":"Fabric Language Kotlin","version":"1.14.4+kotlin.2.5.0","source":"https://modrinth.com/mod/fabric-language-kotlin/version/5gm6MHc3","kind":"dependency"},
+    {"name":"Durability Tooltip","version":"1.2.0+a (file 1.2.0a)","source":"https://github.com/SuperMartijn642/DurabilityTooltip","alternate_official":"https://www.curseforge.com/minecraft/mc-mods/durability-tooltip","kind":"client_mod"},
+    {"name":"SuperMartijn642's Config Lib","version":"1.1.8a","source":"https://modrinth.com/mod/supermartijn642s-config-lib/version/eYcALOr1","kind":"dependency"},
+    {"name":"Iris","version":"1.12.3+26.3","source":"https://modrinth.com/mod/iris/version/fvZhQOqk","kind":"client_mod"},
+    {"name":"Sodium","version":"0.9.3+26.3","source":"https://modrinth.com/mod/sodium/version/tFcTKXDx","kind":"Iris_dependency"},
+    {"name":"LambDynamicLights","version":"4.13.1+26.3","source":"https://modrinth.com/mod/lambdynamiclights/version/psn1Sf1S","kind":"client_mod"},
+    {"name":"Simple Voice Chat","version":"2.6.27+26.3","source":"https://modrinth.com/plugin/simple-voice-chat/version/x9jLR94Q","kind":"client_mod"},
+    {"name":"YetAnotherConfigLib (YACL)","version":"3.9.12+26.3","source":"https://modrinth.com/mod/yacl/version/GAdyZJj9","kind":"dependency"},
+    {"name":"Zoomify","version":"2.16.3+26.3","source":"https://modrinth.com/mod/zoomify/version/bvz5KJLQ","kind":"client_mod"}
+  ],
+  "shader_packs": [
+    {"name":"BSS Shader","version":"1.0.0 / v1.0","source":"https://modrinth.com/shader/bss-shader","minecraft":"26.3","loader":"Iris"}
+  ],
+  "explicitly_excluded": ["server plugins", "worlds", "saves", "launcher settings", "server credentials", "server configuration"]
+}

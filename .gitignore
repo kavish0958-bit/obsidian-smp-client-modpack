@@ -1,0 +1,13 @@
+*.jar
+*.zip
+*.mrpack
+.env
+.env.*
+**/saves/
+**/worlds/
+**/servers.dat
+**/options.txt
+**/TLauncherAdditional.json
+**/server.properties
+**/plugins/
+**/backups/
